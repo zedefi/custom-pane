@@ -1,0 +1,195 @@
+<div _ngcontent-net-c361="" class="summary"><!--bindings={
+  "ng-reflect-ng-if": "false"
+}-->
+  <div _ngcontent-net-c361="" class="module" style="display: flex;">
+    <div _ngcontent-net-c361="" style="flex: 1 0;"><strong _ngcontent-net-c361=""><i _ngcontent-net-c361=""
+          class="file text outline icon"></i> Document Info</strong></div>
+    <div _ngcontent-net-c361="" style="flex: 0 1; white-space: nowrap;"><i _ngcontent-net-c361=""
+        class="expand alternate link pointer icon"></i><i _ngcontent-net-c361=""
+        class="compress alternate link pointer icon"></i></div>
+  </div>
+  <div _ngcontent-net-c361="" class="ui fluid loading accordion">
+    <div class="title" [class.active]="isSectionActive['authors']" (click)="toggleSection('authors')">
+      <i class="fa-solid fa-caret-down dropdown-icon" [class.rotate]="!isSectionActive['authors']"></i> Authors ({{ users.length }})
+      <i class="pencil link icon ng-star-inserted"></i>
+      <i *ngIf="authorLoader === true" class="fas fa-spinner fa-spin"></i>
+    </div>
+    <div class="content" [class.active]="isSectionActive['authors']">
+      <!-- <div _ngcontent-net-c361="" class="ng-star-inserted transition hidden"> -->
+      <div _ngcontent-net-c361="" class="ng-star-inserted">
+        <div _ngcontent-net-c361="" class="form-label" style="margin-top: 0px;"></div>
+        <div _ngcontent-net-c361="" class="ui divider header"></div>
+        <div _ngcontent-net-c361="" class="ng-star-inserted">
+          <div _ngcontent-net-c361="" class="ng-star-inserted">
+            <div _ngcontent-net-c361="" class="ui divider ng-star-inserted"></div>
+            <!--new-->
+            <!-- <ng-container *ngFor="let entryMember of contentTeamCollection.members; trackBy: trackByFn"> -->
+            <ng-container *ngFor="let entry of users">
+              <div _ngcontent-net-c359="" style="display: flex; margin-bottom: 10px;">
+                <ng-container *ngIf="entry.avatar">
+                  <div _ngcontent-net-c359="" style="flex: 0 1; margin-right: 15px;max-height: 100px;
+                  max-width: 100px;
+              "><img _ngcontent-net-c359="" src="{{ entry.avatar }}"
+                      style="max-width: 100px; max-height: 100px; border-radius: 100%; clip-path: circle(40%);"></div>
+                </ng-container>
+                <div _ngcontent-net-c359="" style="flex: 1 0; margin-bottom: 5px;">
+                  <div class="userInfo" _ngcontent-net-c360=""><strong _ngcontent-net-c360="">{{ entry.firstName }} {{ entry.lastName
+                      }}</strong><i _ngcontent-net-c360="" class="grey unhide icon ng-star-inserted"></i></div>
+                  <div class="userInfo" _ngcontent-net-c360="">{{ entry.phoneNumber }}</div>
+                  <div class="userInfo" _ngcontent-net-c360="">{{ entry.email }}</div>
+                  <div class="userInfo" _ngcontent-net-c360="" class="authorDetail ng-star-inserted">Role: {{ entry.role }}</div>
+                </div>
+                <!-- </ng-container> -->
+              </div>
+            </ng-container>
+            <!-- </ng-container> -->
+            <!--new end-->
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="title" [class.active]="isSectionActive['equityTags']" (click)="toggleSection('equityTags')">
+      <i class="fa-solid fa-caret-down dropdown-icon" [class.rotate]="!isSectionActive['equityTags']"></i> Equity Tags
+      <i class="pencil link icon ng-star-inserted"></i>
+    </div>
+    <div class="content" [class.active]="isSectionActive['equityTags']">
+      <div _ngcontent-net-c361="" class="form-section ng-star-inserted transition hidden">
+        <div _ngcontent-net-c361="" class="form-label">ASSET CLASSES</div>
+        <div _ngcontent-net-c361="">{{ (publicationTags[0] && publicationTags[0].value.length !== 0)?publicationTags[0]?.value[0]: "NA" }}</div>
+      </div><!--bindings={
+  "ng-reflect-ng-if": "1"
+}-->
+      <div _ngcontent-net-c361="" class="form-section ng-star-inserted transition hidden">
+        <div _ngcontent-net-c361="" class="form-label">SUB-ASSET CLASSES</div>
+        <div _ngcontent-net-c361="">{{ (publicationTags[1] && publicationTags[1].value.length !== 0)?publicationTags[1]?.value[0]: "NA" }}</div>
+      </div>
+    </div>
+    <div class="title" [class.active]="isSectionActive['distribution']" (click)="toggleSection('distribution')">
+      <i class="fa-solid fa-caret-down dropdown-icon" [class.rotate]="!isSectionActive['distribution']"></i> Distribution
+      <i class="pencil link icon ng-star-inserted"></i>
+    </div>
+    <div class="content" [class.active]="isSectionActive['distribution']">
+      <div _ngcontent-net-c361="" class="form-section ng-star-inserted transition hidden">
+        <div _ngcontent-net-c361="" class="form-label">Securities</div>
+        <div _ngcontent-net-c361="" class="ng-star-inserted"><span _ngcontent-net-c361="" class="ng-star-inserted">{{
+            (distribution[0] && distribution[0].value.length !== 0) ? distribution[0].value[0]: "NA" }} </span></div>
+      </div>
+      <div _ngcontent-net-c361="" class="form-section ng-star-inserted transition hidden">
+        <div _ngcontent-net-c361="" class="form-label">Industries</div>
+        <div _ngcontent-net-c361="" class="ng-star-inserted"><span _ngcontent-net-c361="" class="ng-star-inserted">{{
+          (distribution[1] && distribution[1].value.length !== 0)?distribution[1].value[0]: "NA" }}</span><!--bindings={
+  "ng-reflect-ng-for-of": "[object Object]"
+}--></div><!--bindings={
+  "ng-reflect-ng-if": "1"
+}-->
+      </div><!--bindings={
+  "ng-reflect-ng-if": "[object Object]"
+}-->
+      <div _ngcontent-net-c361="" class="form-section ng-star-inserted transition hidden">
+        <div _ngcontent-net-c361="" class="form-label">Countries</div><!--bindings={
+  "ng-reflect-ng-if": "false"
+}-->
+        <div _ngcontent-net-c361="" class="ng-star-inserted"><span _ngcontent-net-c361="" class="ng-star-inserted"><!--bindings={
+  "ng-reflect-ng-if": "false"
+}-->{{ (distribution[2] && distribution[2].value.length !== 0)?distribution[2].value[0]: "NA" }}</span><!--bindings={
+  "ng-reflect-ng-for-of": "[object Object]"
+}--></div><!--bindings={
+  "ng-reflect-ng-if": "1"
+}-->
+      </div><!--bindings={
+  "ng-reflect-ng-if-else": "[object Object]"
+}-->
+      <div _ngcontent-net-c361="" class="form-section ng-star-inserted transition hidden">
+        <div _ngcontent-net-c361="" class="form-label">Regions</div><!--bindings={
+  "ng-reflect-ng-if": "false"
+}-->
+        <div _ngcontent-net-c361="" class="ng-star-inserted"><span _ngcontent-net-c361="" class="ng-star-inserted"><!--bindings={
+  "ng-reflect-ng-if": "false"
+}-->{{ (distribution[3] && distribution[3].value.length !== 0)?distribution[3].value[0]: "NA" }} </span><!--bindings={
+  "ng-reflect-ng-for-of": "[object Object]"
+}--></div><!--bindings={
+  "ng-reflect-ng-if": "1"
+}-->
+      </div><!--bindings={
+  "ng-reflect-ng-if": "[object Object]"
+}-->
+    </div><!--ng-container--><!--bindings={
+  "ng-reflect-ng-if": "true"
+}-->
+    <div class="title" [class.active]="isSectionActive['releaseInfo']" (click)="toggleSection('releaseInfo')">
+      <i class="fa-solid fa-caret-down dropdown-icon" [class.rotate]="!isSectionActive['releaseInfo']"></i> Release Info
+      <i class="pencil link icon ng-star-inserted"></i>
+    </div>
+    <div class="content" [class.active]="isSectionActive['releaseInfo']">
+      <div _ngcontent-net-c361="" class="form-section ng-star-inserted transition hidden">
+        <div _ngcontent-net-c361="" class="form-label">RELEASE TYPE</div>
+        <div _ngcontent-net-c361="">{{ (releaseInfo[0] && releaseInfo[0].value.length !== 0)?releaseInfo[0]?.value[0]: "NA" }}</div>
+      </div><!--bindings={
+  "ng-reflect-ng-if": "Immediate"
+}--><!--bindings={}-->
+      <div _ngcontent-net-c361="" class="form-section ng-star-inserted transition hidden">
+        <div _ngcontent-net-c361="" class="form-label">TIME ZONE</div>
+        <div _ngcontent-net-c361="">{{ (releaseInfo[1] && releaseInfo[1].value.length !== 0)?releaseInfo[1]?.value[0]: "NA" }}</div>
+      </div><!--bindings={
+  "ng-reflect-ng-if": "America/New_York"
+}-->
+      <div _ngcontent-net-c361="" class="form-section ng-star-inserted transition hidden">
+        <div _ngcontent-net-c361="" class="form-label">DISTRIBUTION TYPE</div>
+        <div _ngcontent-net-c361=""> {{ (releaseInfo[2] && releaseInfo[2].value.length !== 0)?releaseInfo[2]?.value[0]: "NA" }}</div>
+      </div><!--bindings={
+  "ng-reflect-ng-if": "[object Object]"
+}-->
+      <div _ngcontent-net-c361="" class="form-section ng-star-inserted transition hidden">
+        <div _ngcontent-net-c361="" class="form-label">EMAIL FROM</div>
+        <div _ngcontent-net-c361="">{{ (releaseInfo[3] && releaseInfo[3].value.length !== 0)?releaseInfo[3]?.value[0]: "NA" }}</div>
+      </div><!--bindings={
+  "ng-reflect-ng-if": "[object Object]"
+}-->
+      <div _ngcontent-net-c361="" class="form-section ng-star-inserted transition hidden">
+        <div _ngcontent-net-c361="" class="form-label">INCLUDE IN PUB GRID</div>
+        <div _ngcontent-net-c361="">{{ (releaseInfo[4] && releaseInfo[4].value.length !== 0)?releaseInfo[4]?.value[0]: "NA" }}</div>
+      </div><!--bindings={
+  "ng-reflect-ng-if": "[object Object]"
+}-->
+    </div><!--bindings={
+  "ng-reflect-ng-if": "true"
+}--><!--ng-container--><!--bindings={
+  "ng-reflect-ng-if": "true"
+}--><!--bindings={
+  "ng-reflect-ng-if": "false"
+}--><!--bindings={}-->
+    <div _ngcontent-net-c361="" class="module ng-star-inserted" style="display: flex;">
+      <div _ngcontent-net-c361="" style="flex: 1 0;"><strong _ngcontent-net-c361=""><i _ngcontent-net-c361=""
+            class="line chart icon"></i> Tickers &amp; Ratings</strong></div>
+      <div _ngcontent-net-c361="" style="flex: 0 1; white-space: nowrap;"><i _ngcontent-net-c361=""
+          class="expand alternate link pointer icon"></i><i _ngcontent-net-c361=""
+          class="compress alternate link pointer icon"></i></div>
+    </div>
+    <div class="title" [class.active]="isSectionActive['equitySecurities']" (click)="toggleSection('equitySecurities')">
+      <i class="fa-solid fa-caret-down dropdown-icon" [class.rotate]="!isSectionActive['equitySecurities']"></i> Investment Strategy ({{ countrywiseOutlook.length }})
+      <i class="pencil link icon ng-star-inserted"></i>
+      <i *ngIf="equityLoader === true" class="fas fa-spinner fa-spin"></i>
+    </div>
+    <div class="content" [class.active]="isSectionActive['equitySecurities']">
+      <div _ngcontent-net-c361="" class="ng-star-inserted transition hidden"><!--bindings={
+  "ng-reflect-ng-if": "false"
+}-->
+        <ng-container *ngFor="let outlook of countrywiseOutlook">
+          <div _ngcontent-net-c361="" class="rating-row">
+            <div _ngcontent-net-c361="" class="cell block-line-height">
+              <div _ngcontent-net-c361="">{{ outlook.Country }}</div>
+            </div>
+            <div _ngcontent-net-c361="" class="cell right-no-wrapped">
+              <div _ngcontent-net-c361="">{{ outlook.Performance }}</div>
+            </div>
+          </div>
+        </ng-container>
+      </div><!--bindings={
+  "ng-reflect-ng-for-of": "[object Object]"
+}-->
+    </div><!--ng-container--><!--bindings={
+  "ng-reflect-ng-if": "[object Object]"
+}-->
+
+  </div>
+</div>

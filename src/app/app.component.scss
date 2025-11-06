@@ -1,0 +1,246 @@
+.ui.accordion {
+  margin-bottom: 10px;
+}
+
+.userInfo{
+  margin-bottom: 0.5px;
+}
+
+.rotate {
+  transform: rotate(-90deg);
+}
+
+.dropdown-icon {
+  margin-right: 8px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.ui.accordion .title {
+  font-size: 14px;
+  font-weight: bold;
+  color: #007eb6;
+  padding: 15px;
+  cursor: pointer;
+  padding: 12px 15px;
+  background-color: #f8f9fa;
+  border: 1px solid #e1e4e8;
+  margin-top: 5px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  transition: background-color 0.2s ease;
+}
+
+.ui.accordion .title:hover {
+  background-color: #e9ecef;
+}
+
+.ui.accordion .title~.title {
+  border-top: 1px solid #E8ECF0;
+}
+
+.ui.accordion .title .link.icon {
+  float: right;
+}
+
+.ui.accordion .content {
+  margin: 10px 20px 10px 25px;
+}
+
+.link.icon {
+  color: #007eb6;
+}
+
+.form-label {
+  font-size: 11px;
+  font-weight: bold;
+  color: #c4c8ca;
+  text-transform: uppercase;
+}
+
+.form-label>label {
+  display: inline-block;
+  margin-left: 5px;
+  margin-bottom: 3px;
+  border: 1px solid #333333;
+  color: #333333;
+  padding: 0 2px;
+  border-radius: 4px;
+  font-size: 9px;
+}
+
+.ui.accordion .content li {
+  margin-bottom: 15px;
+}
+
+.ui.accordion .content li>div:not(:first-child) {
+  margin-left: 12px;
+}
+
+.form-section {
+  margin-bottom: 10px;
+}
+
+.negative.message {
+  margin: 10px;
+}
+
+.module {
+  padding: 10px 15px;
+  border-bottom: 2px solid #007eb6;
+  font-size: 15px;
+}
+
+.summary {
+  font-family: Lato,sans-serif;
+  font-size: 14px;
+  color: #333;
+}
+
+.light-text {
+  color: #c4c8ca;
+}
+
+.pointer {
+  cursor: pointer;
+}
+
+reference-type .ui.horizontal.label {
+  margin: 0 !important;
+}
+
+.link {
+  margin-top: 10px;
+}
+
+.ui.divider.header {
+  margin-top: 5px !important;
+}
+
+.rating {
+  color: #999;
+  font-size: 10px;
+}
+
+.right-no-wrapped {
+  text-align: end;
+  white-space: nowrap;
+}
+
+.block-line-height {
+  line-height: 1.4em;
+}
+
+.trade-idea {
+  padding: 14px 0 0;
+}
+
+.trade-idea .lead {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.trade-idea .author {
+  font-size: 13px;
+}
+
+.content.ml20 {
+  margin-left: 20px !important;
+}
+
+.content.pt0 {
+  padding-top: 0 !important;
+}
+
+.trade-idea .divider {
+  margin-left: -20px !important;
+  margin-bottom: 0 !important;
+  margin-right: -20px !important;
+}
+
+.trade-idea.pl20 {
+  padding-left: 20px;
+}
+
+.rating-row {
+  display: flex;
+}
+
+.rating-row>.cell {
+  flex: 0 1;
+  padding: 0.4em 0.4em;
+}
+
+.rating-row>.cell:first-of-type {
+  flex: 1 0;
+}
+
+.changed {
+  background-color: rgba(0, 126, 182, 0.4);
+}
+
+p.current {
+  font-weight: bold;
+}
+
+.flipcard {
+  padding-bottom: 15px;
+}
+
+.flipcard ul {
+  list-style: none;
+  padding-left: 25px;
+}
+
+.flipcard ul li {
+  padding-bottom: 0;
+  margin-bottom: 3px;
+}
+
+.ui.accordion .title i.dropdown.icon {
+  margin-right: 10px;
+  transition: transform 0.2s ease;
+}
+
+.ui.accordion .title.active i.dropdown.icon {
+  transform: rotate(90deg);
+}
+
+.ui.accordion .content {
+  padding: 0;
+  margin-bottom: 10px;
+}
+
+// .ui.accordion .content > div {
+//   padding: 15px;
+// }
+
+/* For the hidden sections that should be visible when expanded */
+.ui.accordion .content .transition.hidden {
+  display: none;
+}
+
+.ui.accordion .content.active .transition.hidden {
+  display: block;
+}
+
+/* Animation for smooth expansion */
+.ui.accordion .content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-out;
+}
+
+.ui.accordion .content.active {
+  max-height: 2000px; /* Adjust based on your content */
+}
+
+/* Style for the pencil/edit icons */
+.title i.pencil.link.icon {
+  margin-left: auto;
+  color: #6c757d;
+}
+
+.title i.pencil.link.icon:hover {
+  color: #495057;
+}
